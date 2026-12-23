@@ -2,6 +2,7 @@
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>domek mikolaja</title>
 </head>
@@ -17,7 +18,66 @@ img{
     height: 250px;
     weight: 250px;
 }
+/* Podstawowe dopasowanie */
+* {
+    box-sizing: border-box;
+}
 
+html, body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+
+/* Obrazy dopasowują się do ekranu */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* TELEFONY */
+@media screen and (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: clamp(24px, 7vw, 36px);
+    }
+
+    p {
+        font-size: clamp(14px, 4vw, 18px);
+    }
+
+    button {
+        max-width: 100%;
+        font-size: 16px;
+        padding: 12px 20px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* MAŁE TELEFONY */
+@media screen and (max-width: 400px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    button {
+        font-size: 14px;
+    }
+}
 </style>
 
 <img
